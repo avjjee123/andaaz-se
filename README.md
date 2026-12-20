@@ -32,7 +32,7 @@ npm --prefix frontend ci
 Start the backend and frontend in separate terminals from the repository root:
 
 ```sh
-uv run --locked python -m backend.local_api
+uv run --locked python -m backend.local
 ```
 
 ```sh
